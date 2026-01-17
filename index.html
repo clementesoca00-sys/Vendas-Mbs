@@ -1,0 +1,311 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+header {
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+main {
+  padding: 40px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.operadoras {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.botao {
+  width: 220px;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.botao img {
+  width: 120px;
+  margin-bottom: 15px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Cores das operadoras */
+.vodacom { background: red; }
+.movitel { background: orange; }
+.tmcel { background: green; }
+
+.planos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.plano {
+  background: white;
+  width: 220px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.plano h3, .plano h4 {
+  margin: 10px 0;
+}
+
+.preco {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.plano button {
+  border: none;
+  padding: 10px;
+  width: 100%;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-vodacom { background: red; }
+.btn-movitel { background: orange; }
+.btn-tmcel { background: green; }
+
+.periodo { margin-top: 40px; }
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+}
+function comprar(operadora, numero) {
+  alert(`Copie o número e envie o valor.\nCompre (pague) e aguarde 2 minutos para os megabytes (Mbs) refletirem na sua conta.\n\nOperadora: ${operadora}\nNúmero: ${numero}\nObrigado.`);
+}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Vendas de Megabytes (MBS)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header style="background:#222; padding:25px; text-align:center;">
+  <h1 style="color:red; margin-bottom:15px;">VENDAS DE MEGABYTES (MBS)</h1>
+  <p style="color:white; margin-bottom:20px;">Fornecedor de Megabytes para todas as operadoras</p>
+
+  <div style="display:flex; justify-content:center; gap:30px; align-items:center;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Vodacom_logo.png" alt="Vodacom" width="100">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Movitel_logo.png" alt="Movitel" width="100">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Tmcel_logo.png" alt="Tmcel" width="100">
+  </div>
+</header>
+
+<main>
+  <h2 style="margin-top:40px;">Escolha a Operadora</h2>
+
+  <div class="operadoras">
+
+    <a href="vodacom.html" class="botao vodacom">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Vodacom_logo.png" alt="Vodacom">
+      <span>VODACOM</span>
+    </a>
+
+    <a href="movitel.html" class="botao movitel">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Movitel_logo.png" alt="Movitel">
+      <span>MOVITEL</span>
+    </a>
+
+    <a href="tmcel.html" class="botao tmcel">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Tmcel_logo.png" alt="Tmcel">
+      <span>TMCEL</span>
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 - Vendas de Megabytes (MBS)</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Vodacom - Vendas de Megabytes (MBS)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header style="background:red;">
+  <h1>VODACOM</h1>
+</header>
+
+<main>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Vodacom_logo.png" width="200">
+
+  <h2>Planos Vodacom</h2>
+
+  <div class="periodo">
+    <h3>Semanal</h3>
+    <div class="planos">
+      <div class="plano"><h4>2 GB</h4><p class="preco">65 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>4 GB</h4><p class="preco">110 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>4.5 GB</h4><p class="preco">130 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>10 GB</h4><p class="preco">500 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>20 GB</h4><p class="preco">930 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+    </div>
+  </div>
+
+  <div class="periodo">
+    <h3>Mensal</h3>
+    <div class="planos">
+      <div class="plano"><h4>5 GB</h4><p class="preco">410 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>9 GB</h4><p class="preco">750 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>16 GB</h4><p class="preco">1500 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>20 GB</h4><p class="preco">1850 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+      <div class="plano"><h4>30 GB</h4><p class="preco">2300 MT</p><button class="btn-vodacom" onclick="comprar('VODACOM','870421874')">Comprar</button></div>
+    </div>
+  </div>
+
+  <br><a href="index.html">⬅ Voltar</a>
+</main>
+
+<footer>
+  <p>© 2026 - Vendas de Megabytes (MBS)</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Movitel - Vendas de Megabytes (MBS)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header style="background:orange;">
+  <h1>MOVITEL</h1>
+</header>
+
+<main>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Movitel_logo.png" width="200">
+
+  <h2>Planos Movitel</h2>
+
+  <div class="periodo">
+    <h3>Semanal</h3>
+    <div class="planos">
+      <div class="plano"><h4>2 GB</h4><p class="preco">65 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>4 GB</h4><p class="preco">110 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>4.5 GB</h4><p class="preco">130 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>10 GB</h4><p class="preco">500 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>20 GB</h4><p class="preco">930 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+    </div>
+  </div>
+
+  <div class="periodo">
+    <h3>Mensal</h3>
+    <div class="planos">
+      <div class="plano"><h4>5 GB</h4><p class="preco">410 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>9 GB</h4><p class="preco">750 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>16 GB</h4><p class="preco">1500 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>20 GB</h4><p class="preco">1850 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+      <div class="plano"><h4>30 GB</h4><p class="preco">2300 MT</p><button class="btn-movitel" onclick="comprar('MOVITEL','870421874')">Comprar</button></div>
+    </div>
+  </div>
+
+  <br><a href="index.html">⬅ Voltar</a>
+</main>
+
+<footer>
+  <p>© 2026 - Vendas de Megabytes (MBS)</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>TMCEL - Vendas de Megabytes (MBS)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header style="background:green;">
+  <h1>TMCEL</h1>
+</header>
+
+<main>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Tmcel_logo.png" width="200">
+
+  <h2>Planos TMCEL</h2>
+
+  <div class="periodo">
+    <h3>Semanal</h3>
+    <div class="planos">
+      <div class="plano"><h4>2 GB</h4><p class="preco">50 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>4 GB</h4><p class="preco">95 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>4.5 GB</h4><p class="preco">120 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>10 GB</h4><p class="preco">470 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>20 GB</h4><p class="preco">855 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+    </div>
+  </div>
+
+  <div class="periodo">
+    <h3>Mensal</h3>
+    <div class="planos">
+      <div class="plano"><h4>5 GB</h4><p class="preco">400 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>9 GB</h4><p class="preco">700 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>16 GB</h4><p class="preco">1400 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>20 GB</h4><p class="preco">1850 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+      <div class="plano"><h4>30 GB</h4><p class="preco">2100 MT</p><button class="btn-tmcel" onclick="comprar('TMCEL','833786021')">Comprar</button></div>
+    </div>
+  </div>
+
+  <br><a href="index.html">⬅ Voltar</a>
+</main>
+
+<footer>
+  <p>© 2026 - Vendas de Megabytes (MBS)</p>
+</footer>
+
+</body>
+</html>
